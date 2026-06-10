@@ -1,0 +1,2 @@
+Tipo: Carro | Placa: ABC1234 | Custo Total: R$ 3000,00 | IPVA: R$ 60,00
+Tipo: Caminhao | Placa: XYZ9876 | Custo Total: R$ 5775,00 | IPVA: R$ 75,00
